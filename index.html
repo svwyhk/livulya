@@ -4,15 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <title>С днём рождения, Лизочка!!!💋💋💋</title>
-    
-    <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
-    
-    <!-- Google Fonts: Cormorant Garamond, Caveat, Inter -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-
     <script>
         tailwind.config = {
             theme: {
@@ -35,13 +30,11 @@
             }
         }
     </script>
-
     <style>
         html {
             scroll-behavior: smooth;
             -webkit-tap-highlight-color: transparent;
         }
-        
         body {
             background-color: #FAF6F0;
             background-image: 
@@ -52,7 +45,6 @@
             color: #4A403C;
             overflow-x: hidden;
         }
-
         @keyframes spin-slow {
             from { transform: rotate(0deg); }
             to { transform: rotate(360deg); }
@@ -63,7 +55,6 @@
         .vinyl-paused {
             animation-play-state: paused;
         }
-
         @keyframes heartbeat {
             0%, 100% { transform: scale(1); }
             15% { transform: scale(1.15); }
@@ -74,7 +65,6 @@
         .animate-heartbeat {
             animation: heartbeat 2.4s ease-in-out infinite;
         }
-
         @keyframes float {
             0%, 100% { transform: translateY(0px); }
             50% { transform: translateY(-6px); }
@@ -82,7 +72,6 @@
         .animate-float {
             animation: float 4s ease-in-out infinite;
         }
-
         .reveal-on-scroll {
             opacity: 0;
             transform: translateY(24px);
@@ -92,13 +81,11 @@
             opacity: 1;
             transform: translateY(0);
         }
-
         .polaroid-card {
             background: #FFFFFF;
             box-shadow: 0 12px 35px rgba(122, 108, 103, 0.14), 0 2px 6px rgba(122, 108, 103, 0.06);
             transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.35s ease;
         }
-
         input[type="range"].audio-slider {
             -webkit-appearance: none;
             appearance: none;
@@ -117,7 +104,6 @@
             cursor: pointer;
             box-shadow: 0 0 0 3px rgba(200, 146, 152, 0.2);
         }
-
         .glass-card {
             background: rgba(255, 252, 249, 0.78);
             backdrop-filter: blur(12px);
@@ -125,7 +111,6 @@
             border: 1px solid rgba(255, 255, 255, 0.85);
             box-shadow: 0 10px 30px rgba(168, 111, 117, 0.08);
         }
-
         #ambient-canvas {
             position: fixed;
             inset: 0;
@@ -134,7 +119,6 @@
             pointer-events: none;
             z-index: 0;
         }
-
         #welcome-overlay {
             transition: opacity 0.8s ease, visibility 0.8s ease;
         }
@@ -218,7 +202,6 @@
                 <span id="photo-counter" class="text-xs font-medium text-dustyDark bg-blush/70 px-3 py-1 rounded-full">1 / 45</span>
             </div>
 
-            <!-- Контейнер для стопки фото со свайпом (без обрезки кадров) -->
             <div id="polaroid-stage" class="relative w-full max-w-[390px] min-h-[380px] max-h-[72vh] mx-auto select-none touch-pan-y flex">
                 <div class="polaroid-card absolute inset-0 rounded-2xl p-3 pb-16 -rotate-3 opacity-70 scale-[0.96] pointer-events-none"></div>
                 <div class="polaroid-card absolute inset-0 rounded-2xl p-3 pb-16 rotate-2 opacity-85 scale-[0.98] pointer-events-none"></div>
